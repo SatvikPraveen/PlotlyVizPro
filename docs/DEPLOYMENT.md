@@ -36,9 +36,10 @@ manifest are committed, so no data step is required.
 
 ## GitHub Pages (docs)
 
-`.github/workflows/docs.yml` builds MkDocs with `--strict` and deploys to the
-`gh-pages` branch on every push to `main` that touches `docs/`, `mkdocs.yml`,
-the package or the README. Enable Pages → "Deploy from branch: gh-pages" once.
+`.github/workflows/docs.yml` builds MkDocs with `--strict` and publishes the
+built site straight to GitHub Pages on every push to `main` that touches
+`docs/`, `mkdocs.yml`, the package or the README. Set Pages → Source to
+"GitHub Actions" once; no separate deployment branch is used.
 
 ## PyPI release
 
