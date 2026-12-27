@@ -222,3 +222,7 @@ Oliveira & Fernandes (2009), Ottosson (2020), Steinarsson (2013), Jugel et al. (
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+---
+
+If this was useful, a star helps others find it.
